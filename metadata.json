@@ -1,0 +1,6 @@
+{
+  "name": "Latihan SAS Matematika Tingkat Lanjut XII - SMAN 17 Batam",
+  "description": "Aplikasi latihan Sumatif Akhir Semester Ganjil Matematika Tingkat Lanjut Kelas XII SMA Negeri 17 Batam Tahun Pelajaran 2026–2027 dengan pembahasan buku teks dan narator suara MR JO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
